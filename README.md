@@ -2,8 +2,6 @@
 
 This repository contains simulation, feature-engineering, and machine-learning pipelines used to investigate whether temporal population-genetic summary statistics improve inference of balancing selection from time-transect data.
 
-[![DOI](https://zenodo.org/badge/github/1267347219.svg)](https://doi.org/10.5281/zenodo.25125326)
-
 The project focuses on two classification problems:
 
 ### 1. Distinguishing balancing selection from neutral evolution
@@ -847,3 +845,5 @@ Outputs:
 * Best-model metrics table
 * Fold-level F-score table
 * Predictions from the ROC-AUC-selected SVM models
+
+[![DOI](https://zenodo.org/badge/github/1267347219.svg)](https://doi.org/10.5281/zenodo.25125326)
